@@ -11,7 +11,7 @@ Mode: Experience (the work leads), with a Persuade close: freelance and contract
 
 ## Direction contract
 
-THESIS: The page is a shelf of shipped products, and each product brings its own world. Each project is a full-bleed band in that app's own palette, newest first: DropCove's black and white, Liftrix's graphite and orange, Linaw's forest and leaf, tortui's slate and cyan. It refuses the category default of a dark page with a grid of same-size project cards and a résumé underneath.
+THESIS: The page is a shelf of shipped products, and each product brings its own world. Each project is a full-bleed band in that app's own palette, newest first: Gallopwood's sky and plum, DropCove's black and white, Liftrix's graphite and orange, Linaw's forest and leaf, tortui's slate and cyan. It refuses the category default of a dark page with a grid of same-size project cards and a résumé underneath.
 
 OWN-WORLD: The frame is cool concrete (#E7E7E3) with graphite ink (#121316) and no accent of its own, so the projects carry the colour. Bricolage Grotesque for display (condensed width, -0.03em), Schibsted Grotesk for body, and Martian Mono only for data (platforms, versions, stacks) and for tortui's own name, which carries a blinking cyan cursor. (Geist was swapped out after the detector flagged it as overused.) Hairline rules, no shadows on chrome, product media in device frames drawn in CSS (phone, Mac screen, terminal).
 

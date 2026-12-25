@@ -11,13 +11,22 @@
   --on-accent: #f3f3ef;
 }
 
+[data-theme="gallopwood"] {
+  --bg: #8cd9ff;
+  --ink: #2f184b;
+  --muted: #4b3a66;
+  --line: rgba(47, 24, 75, 0.2);
+  --accent: #3b1f5c;
+  --on-accent: #ffffff;
+}
+
 [data-theme="liftrix"] {
-  --bg: #0f1115;
-  --ink: #f5f5f7;
-  --muted: #9aa1ac;
-  --line: rgba(245, 245, 247, 0.14);
-  --accent: #f97316;
-  --on-accent: #0f1115;
+  --bg: #0b0b0c;
+  --ink: #f6f4ef;
+  --muted: #a3a19b;
+  --line: rgba(246, 244, 239, 0.14);
+  --accent: #ff6a13;
+  --on-accent: #0b0b0c;
 }
 
 [data-theme="linaw"] {
@@ -550,6 +559,11 @@ code,
   border-radius: 8px;
   background: #f7f7f7;
   cursor: pointer;
+}
+
+/* A tablet held sideways: the same bezel around a full 16:9 game capture. */
+.tablet video {
+  aspect-ratio: 16 / 9;
 }
 
 /* Screen controls sit off the capture (the notch panel and result files
@@ -1371,6 +1385,56 @@ html:not(.js) .now {
 
 .play[data-failed] > :not(.play-title):not(.play-sub) {
   display: none;
+}
+
+/* ── Gallopwood: the sky rings ────────────────────────────────────────── */
+.gw-stage {
+  aspect-ratio: 16 / 9;
+  min-height: 15rem;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px var(--line);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Only a flight takes over touch; before that the page scrolls as usual. */
+.is-flying .gw-stage {
+  touch-action: none;
+}
+
+.gw-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.gw-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem 1.25rem;
+}
+
+.gw-controls .button {
+  min-width: 7.5rem;
+  justify-content: center;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.gw-count {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+.gw-keys {
+  margin-left: auto;
+  font-size: 0.9375rem;
+  color: var(--muted);
 }
 
 /* ── DropCove: the notch ──────────────────────────────────────────────── */

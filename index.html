@@ -6,7 +6,7 @@
     <title>Kristoff Ampong · Full-stack and mobile engineer</title>
     <meta
       name="description"
-      content="Full-stack and mobile engineer with 14 years in production. I design, build and ship products end to end: DropCove, Liftrix, Linaw and Tortui."
+      content="Full-stack and mobile engineer with 14 years in production. I design, build and ship products end to end: Gallopwood, DropCove, Liftrix, Linaw and Tortui."
     />
     <meta property="og:title" content="Kristoff Ampong" />
     <meta property="og:description" content="I design, build and ship products end to end." />
@@ -72,19 +72,19 @@
 
         <!-- Latest: one product at a time. To feature a new one, swap the
              data-theme, the media figure and the link; nothing else changes. -->
-        <div class="hero-latest" data-theme="dropcove">
+        <div class="hero-latest" data-theme="gallopwood">
           <p class="latest-tag">Latest release</p>
-          <figure class="screen latest-media">
-            <video class="loop" muted loop playsinline preload="none" poster="media/dropcove-poster.webp" aria-label="Latest release, DropCove: a screenshot dragged onto the notch, the ranked action tiles, and the converted result">
-              <source src="media/dropcove.webm" type="video/webm" />
-              <source src="media/dropcove.mp4" type="video/mp4" />
+          <figure class="screen tablet latest-media">
+            <video class="loop" muted loop playsinline preload="none" poster="media/gallopwood-poster.webp" aria-label="Latest release, Gallopwood: a winged horse flying at sky rings, riding to the village, the stable, a home by a pond, the farm and a campfire">
+              <source src="media/gallopwood.webm" type="video/webm" />
+              <source src="media/gallopwood.mp4" type="video/mp4" />
             </video>
           </figure>
-          <a class="latest-link" href="#dropcove" aria-label="Latest release: DropCove. Drop a file on your Mac's notch to convert, compress or OCR it. Jump to the project.">
-            <img src="images/projects/dropcove-icon.png" alt="" width="44" height="44" />
+          <a class="latest-link" href="#gallopwood" aria-label="Latest release: Gallopwood. An offline 3D horse world for kids, on iPhone and iPad. Jump to the project.">
+            <img src="images/projects/gallopwood-icon.png" alt="" width="44" height="44" />
             <span class="latest-text">
-              <strong>DropCove</strong>
-              <span>Drop a file on your Mac's notch to convert, compress or OCR it.</span>
+              <strong>Gallopwood</strong>
+              <span>An offline 3D horse world for kids, on iPhone and iPad.</span>
             </span>
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -93,6 +93,65 @@
 
       <!-- Work -->
       <div id="work" class="work">
+        <!-- Gallopwood -->
+        <section class="project" id="gallopwood" data-theme="gallopwood" aria-labelledby="gallopwood-name">
+          <div class="project-summary">
+            <img src="images/projects/gallopwood-icon.png" alt="" class="app-icon" width="72" height="72" />
+            <h2 class="project-name" id="gallopwood-name">Gallopwood</h2>
+            <p class="meta">iPhone · iPad · paid once · v1.1</p>
+            <p class="project-line">
+              An offline 3D horse world for kids. Make a rider, style a horse,
+              earn its wings and go exploring.
+            </p>
+            <div class="project-links">
+              <a class="button" href="https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905" target="_blank" rel="noopener">App Store <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+
+          <div class="project-detail">
+            <figure class="screen tablet project-screen">
+              <video class="loop" muted loop playsinline preload="none" poster="media/gallopwood-poster.webp" aria-label="Gallopwood: a winged horse flying at sky rings, riding to the village, the stable, a home by a pond, the farm and a campfire">
+                <source src="media/gallopwood.webm" type="video/webm" />
+                <source src="media/gallopwood.mp4" type="video/mp4" />
+              </video>
+            </figure>
+
+            <div class="play gw" data-demo="gallopwood">
+              <h3 class="play-title">Fly through the rings</h3>
+              <p class="play-sub">A small browser take on Gallopwood's sky rings. Hold to climb, let go to glide. As in the game, there's no way to lose.</p>
+              <div class="gw-stage" tabindex="0" role="application" aria-roledescription="flying game" aria-label="Sky rings. Space takes off; hold Space or the up arrow to climb, let go to glide, Escape to land.">
+                <canvas aria-hidden="true"></canvas>
+              </div>
+              <div class="gw-controls">
+                <button type="button" class="button" id="gw-start">Take off</button>
+                <p class="gw-count">0 / 10 rings</p>
+                <p class="gw-keys">Hold the sky, or <kbd>space</kbd></p>
+              </div>
+              <p class="sr-only gw-live" aria-live="polite"></p>
+            </div>
+
+            <dl class="notes">
+              <div>
+                <dt>Made in code</dt>
+                <dd>The meshes, the world, the sound effects and the music are all generated by scripts. There are no bought assets and no plugins.</dd>
+              </div>
+              <div>
+                <dt>Safe to hand over</dt>
+                <dd>It plays fully offline, with no ads, no chat, no accounts and no in-app purchases. It collects nothing, and grown-up features sit behind a parental gate.</dd>
+              </div>
+              <div>
+                <dt>Nothing to fail</dt>
+                <dd>No timers that punish and no streaks to lose. Chopped trees grow back, and names come from word pickers, so there's no typing.</dd>
+              </div>
+              <div>
+                <dt>Saves worth trusting</dt>
+                <dd>Saves are versioned, checksummed and written atomically, with two rotating backups and a file that parents can export.</dd>
+              </div>
+            </dl>
+            <p class="stack">Godot 4 · GDScript · procedural meshes · generated audio · iOS</p>
+          </div>
+        </section>
+
         <!-- DropCove -->
         <section class="project project-notched" id="dropcove" data-theme="dropcove" aria-labelledby="dropcove-name">
           <div class="dc-stage" data-demo="dropcove">
@@ -157,7 +216,7 @@
           <div class="project-summary">
             <img src="images/projects/liftrix-icon.png" alt="" class="app-icon" width="72" height="72" />
             <h2 class="project-name" id="liftrix-name">Liftrix</h2>
-            <p class="meta">iOS · Android in testing · Web</p>
+            <p class="meta">iOS · watchOS · Web · Android in testing · v1.8</p>
             <p class="project-line">
               A training app for functional fitness, fitness racing, powerlifting,
               weightlifting and bodybuilding.
@@ -170,7 +229,7 @@
 
           <div class="project-detail">
             <figure class="phone project-phone">
-              <video class="loop" muted loop playsinline preload="none" poster="media/liftrix-poster.webp" aria-label="Liftrix screens: interval timer, Snap WOD editor and Bar Path analysis">
+              <video class="loop" muted loop playsinline preload="none" poster="media/liftrix-poster.webp" aria-label="Liftrix screens: interval timer, logging a set, Bar Path analysis and heart rate for a finished workout">
                 <source src="media/liftrix.webm" type="video/webm" />
                 <source src="media/liftrix.mp4" type="video/mp4" />
               </video>
@@ -205,6 +264,14 @@
 
             <dl class="notes">
               <div>
+                <dt>New in 1.8</dt>
+                <dd>Run a workout from Apple Watch and its average and max heart rate and active calories land in the details on your iPhone. Pro charts it by round and race split.</dd>
+              </div>
+              <div>
+                <dt>Readable across the gym</dt>
+                <dd>The 1.7 redesign turns the timer into one block of colour that drains as time runs, and puts the set you're on front and center.</dd>
+              </div>
+              <div>
                 <dt>Bar Path</dt>
                 <dd>Film a lift and get the bar's path and velocity, tracked on the device and scaled from a measured plate.</dd>
               </div>
@@ -217,11 +284,11 @@
                 <dd>Swift and Kotlin modules burn the timer into recorded video and keep audio cues firing on a locked screen.</dd>
               </div>
               <div>
-                <dt>Gym portal</dt>
-                <dd>A multi-tenant membership portal each gym runs on its own subdomain, on the same backend.</dd>
+                <dt>For gyms</dt>
+                <dd>Members join with a code to see today's workout and the leaderboard. Each gym runs its own portal on its own subdomain, on the same backend.</dd>
               </div>
             </dl>
-            <p class="stack">React Native · Expo · TypeScript · Swift · Kotlin · Supabase · Postgres · RevenueCat · Gemini · Next.js · Cloudflare Workers</p>
+            <p class="stack">React Native · Expo · TypeScript · Swift · watchOS · Kotlin · Supabase · Postgres · RevenueCat · Gemini · Next.js · Cloudflare Workers</p>
           </div>
         </section>
 
@@ -371,12 +438,12 @@
         <div class="index">
           <details>
             <summary>
-              <span class="index-area">Mobile and Mac apps</span>
-              <span class="index-stack">React Native · Expo · SwiftUI · AppKit · Kotlin</span>
+              <span class="index-area">Mobile apps, Mac apps and games</span>
+              <span class="index-stack">React Native · Expo · SwiftUI · AppKit · Kotlin · Godot</span>
               <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
             </summary>
             <p>
-              You bring the idea; I get it onto the App Store and Google Play. Native features where they matter, subscriptions that just work, and the back-and-forth with app review handled for you. Liftrix and Linaw are two I took there on my own, and DropCove is a Mac app I sell direct, signed and notarized.
+              You bring the idea; I get it onto the App Store and Google Play. Native features where they matter, subscriptions that just work, and the back-and-forth with app review handled for you. Liftrix, Linaw and Gallopwood are three I took to the App Store on my own, and DropCove is a Mac app I sell direct, signed and notarized.
             </p>
           </details>
           <details>

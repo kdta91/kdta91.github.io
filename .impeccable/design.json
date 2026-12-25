@@ -71,65 +71,65 @@
       "liftrix-graphite": {
         "role": "neutral",
         "displayName": "Liftrix Graphite",
-        "canonical": "#0f1115",
-        "oklch": "oklch(17.7% 0.009 264)",
+        "canonical": "#0b0b0c",
+        "oklch": "oklch(15.0% 0.002 286)",
         "tonalRamp": [
-          "oklch(15% 0.009 264)",
-          "oklch(26% 0.009 264)",
-          "oklch(38% 0.009 264)",
-          "oklch(49% 0.009 264)",
-          "oklch(61% 0.009 264)",
-          "oklch(72% 0.009 264)",
-          "oklch(84% 0.009 264)",
-          "oklch(95% 0.009 264)"
+          "oklch(15% 0.002 286)",
+          "oklch(26% 0.002 286)",
+          "oklch(38% 0.002 286)",
+          "oklch(49% 0.002 286)",
+          "oklch(61% 0.002 286)",
+          "oklch(72% 0.002 286)",
+          "oklch(84% 0.002 286)",
+          "oklch(95% 0.002 286)"
         ]
       },
       "liftrix-ink": {
         "role": "neutral",
         "displayName": "Liftrix Ink",
-        "canonical": "#f5f5f7",
-        "oklch": "oklch(97.1% 0.003 286)",
+        "canonical": "#f6f4ef",
+        "oklch": "oklch(96.7% 0.007 89)",
         "tonalRamp": [
-          "oklch(15% 0.003 286)",
-          "oklch(26% 0.003 286)",
-          "oklch(38% 0.003 286)",
-          "oklch(49% 0.003 286)",
-          "oklch(61% 0.003 286)",
-          "oklch(72% 0.003 286)",
-          "oklch(84% 0.003 286)",
-          "oklch(95% 0.003 286)"
+          "oklch(15% 0.007 89)",
+          "oklch(26% 0.007 89)",
+          "oklch(38% 0.007 89)",
+          "oklch(49% 0.007 89)",
+          "oklch(61% 0.007 89)",
+          "oklch(72% 0.007 89)",
+          "oklch(84% 0.007 89)",
+          "oklch(95% 0.007 89)"
         ]
       },
       "liftrix-muted": {
         "role": "neutral",
         "displayName": "Liftrix Muted",
-        "canonical": "#9aa1ac",
-        "oklch": "oklch(70.7% 0.018 259)",
+        "canonical": "#a3a19b",
+        "oklch": "oklch(70.9% 0.009 92)",
         "tonalRamp": [
-          "oklch(15% 0.018 259)",
-          "oklch(26% 0.018 259)",
-          "oklch(38% 0.018 259)",
-          "oklch(49% 0.018 259)",
-          "oklch(61% 0.018 259)",
-          "oklch(72% 0.018 259)",
-          "oklch(84% 0.018 259)",
-          "oklch(95% 0.018 259)"
+          "oklch(15% 0.009 92)",
+          "oklch(26% 0.009 92)",
+          "oklch(38% 0.009 92)",
+          "oklch(49% 0.009 92)",
+          "oklch(61% 0.009 92)",
+          "oklch(72% 0.009 92)",
+          "oklch(84% 0.009 92)",
+          "oklch(95% 0.009 92)"
         ]
       },
       "liftrix-orange": {
         "role": "secondary",
         "displayName": "Liftrix Orange",
-        "canonical": "#f97316",
-        "oklch": "oklch(70.5% 0.187 48)",
+        "canonical": "#ff6a13",
+        "oklch": "oklch(70.1% 0.200 44)",
         "tonalRamp": [
-          "oklch(15% 0.187 48)",
-          "oklch(26% 0.187 48)",
-          "oklch(38% 0.187 48)",
-          "oklch(49% 0.187 48)",
-          "oklch(61% 0.187 48)",
-          "oklch(72% 0.187 48)",
-          "oklch(84% 0.187 48)",
-          "oklch(95% 0.187 48)"
+          "oklch(15% 0.200 44)",
+          "oklch(26% 0.200 44)",
+          "oklch(38% 0.200 44)",
+          "oklch(49% 0.200 44)",
+          "oklch(61% 0.200 44)",
+          "oklch(72% 0.200 44)",
+          "oklch(84% 0.200 44)",
+          "oklch(95% 0.200 44)"
         ]
       },
       "linaw-forest": {
@@ -311,6 +311,75 @@
         "role": "neutral",
         "displayName": "Tortui Hairline",
         "purpose": "The world's ink at 14% alpha; every rule, divider, ghost border and seam."
+      },
+      "gallopwood-sky": {
+        "role": "neutral",
+        "displayName": "Gallopwood Sky",
+        "canonical": "#8cd9ff",
+        "oklch": "oklch(84.9% 0.093 231)",
+        "tonalRamp": [
+          "oklch(15% 0.093 231)",
+          "oklch(26% 0.093 231)",
+          "oklch(38% 0.093 231)",
+          "oklch(49% 0.093 231)",
+          "oklch(61% 0.093 231)",
+          "oklch(72% 0.093 231)",
+          "oklch(84% 0.093 231)",
+          "oklch(95% 0.093 231)"
+        ]
+      },
+      "gallopwood-plum": {
+        "role": "neutral",
+        "displayName": "Gallopwood Plum",
+        "canonical": "#2f184b",
+        "oklch": "oklch(27.1% 0.091 301)",
+        "tonalRamp": [
+          "oklch(15% 0.091 301)",
+          "oklch(26% 0.091 301)",
+          "oklch(38% 0.091 301)",
+          "oklch(49% 0.091 301)",
+          "oklch(61% 0.091 301)",
+          "oklch(72% 0.091 301)",
+          "oklch(84% 0.091 301)",
+          "oklch(95% 0.091 301)"
+        ]
+      },
+      "gallopwood-muted": {
+        "role": "neutral",
+        "displayName": "Gallopwood Muted",
+        "canonical": "#4b3a66",
+        "oklch": "oklch(38.7% 0.075 301)",
+        "tonalRamp": [
+          "oklch(15% 0.075 301)",
+          "oklch(26% 0.075 301)",
+          "oklch(38% 0.075 301)",
+          "oklch(49% 0.075 301)",
+          "oklch(61% 0.075 301)",
+          "oklch(72% 0.075 301)",
+          "oklch(84% 0.075 301)",
+          "oklch(95% 0.075 301)"
+        ]
+      },
+      "gallopwood-violet": {
+        "role": "secondary",
+        "displayName": "Gallopwood Violet",
+        "canonical": "#3b1f5c",
+        "oklch": "oklch(31.1% 0.105 302)",
+        "tonalRamp": [
+          "oklch(15% 0.105 302)",
+          "oklch(26% 0.105 302)",
+          "oklch(38% 0.105 302)",
+          "oklch(49% 0.105 302)",
+          "oklch(61% 0.105 302)",
+          "oklch(72% 0.105 302)",
+          "oklch(84% 0.105 302)",
+          "oklch(95% 0.105 302)"
+        ]
+      },
+      "gallopwood-line": {
+        "role": "neutral",
+        "displayName": "Gallopwood Hairline",
+        "purpose": "The world's ink at 20% alpha; every rule, divider, ghost border and seam."
       }
     },
     "typographyMeta": {
@@ -452,7 +521,7 @@
       "refersTo": "button-primary-liftrix",
       "description": "The same pill reading the Liftrix world: orange fill, graphite text.",
       "html": "<div class=\"ds-world-liftrix\"><a class=\"ds-btn\" href=\"#\">liftrix.app <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M9 7h8v8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
-      "css": ".ds-world-liftrix { --bg: #0f1115; --ink: #f5f5f7; --accent: #f97316; --on-accent: #0f1115; background: var(--bg); padding: 24px; } .ds-btn { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.875rem; padding: 0.7rem 1.25rem; border-radius: 999px; border: 1px solid var(--accent, #121316); background: var(--accent, #121316); color: var(--on-accent, #f3f3ef); font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 0.975rem; text-decoration: none; cursor: pointer; transition: background-color 650ms cubic-bezier(0.16, 1, 0.3, 1), color 650ms cubic-bezier(0.16, 1, 0.3, 1), border-color 650ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:hover { transform: translateY(-1px); } .ds-btn:active { transform: translateY(0); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #121316); outline-offset: 3px; } .ds-btn svg { width: 1.125em; height: 1.125em; }"
+      "css": ".ds-world-liftrix { --bg: #0b0b0c; --ink: #f6f4ef; --accent: #ff6a13; --on-accent: #0b0b0c; background: var(--bg); padding: 24px; } .ds-btn { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.875rem; padding: 0.7rem 1.25rem; border-radius: 999px; border: 1px solid var(--accent, #121316); background: var(--accent, #121316); color: var(--on-accent, #f3f3ef); font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 0.975rem; text-decoration: none; cursor: pointer; transition: background-color 650ms cubic-bezier(0.16, 1, 0.3, 1), color 650ms cubic-bezier(0.16, 1, 0.3, 1), border-color 650ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:hover { transform: translateY(-1px); } .ds-btn:active { transform: translateY(0); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #121316); outline-offset: 3px; } .ds-btn svg { width: 1.125em; height: 1.125em; }"
     },
     {
       "name": "Ghost Button",
@@ -484,7 +553,7 @@
       "refersTo": "phone-frame",
       "description": "Realistic CSS phone, identical in every world: 1.7% black bezel, titanium edge ring, Dynamic Island; the 44px play/pause sits centred below a project phone, off the app UI.",
       "html": "<div class=\"ds-world-dark\"><figure class=\"ds-phone\"><div class=\"ds-screen\"></div><button class=\"ds-loop\" type=\"button\" aria-label=\"Pause Liftrix screens\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M7 5h3.5v14H7zM13.5 5H17v14h-3.5z\"/></svg></button></figure></div>",
-      "css": ".ds-world-dark { --ink: #f5f5f7; background: #0f1115; padding: 32px 32px 90px; } .ds-phone { position: relative; width: 180px; aspect-ratio: 600 / 1304; padding: 1.7%; border-radius: 14.5% / 6.7%; background: #050506; box-shadow: 0 0 0 1.5px #4a4c52, 0 0 0 2.5px #1b1c1f, inset 0 0 0 1px rgba(255,255,255,0.06), 0 30px 60px -20px rgba(0,0,0,0.5), 0 10px 20px -10px rgba(0,0,0,0.3); margin: 0 auto; } .ds-phone::before { content: ''; position: absolute; top: 3.1%; left: 50%; width: 29%; height: 3.9%; translate: -50% 0; border-radius: 999px; background: #000; z-index: 2; } .ds-screen { width: 100%; height: 100%; border-radius: 12.8% / 5.9%; background: #1c1f26; } .ds-loop { position: absolute; left: 50%; bottom: -58px; translate: -50% 0; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--ink) 10%, transparent); color: var(--ink); opacity: 0.8; cursor: pointer; transition: opacity 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-loop:hover, .ds-loop:focus-visible { opacity: 1; } .ds-loop:focus-visible { outline: 2px solid #f97316; outline-offset: 3px; } .ds-loop:active { transform: scale(0.94); } .ds-loop svg { width: 18px; height: 18px; }"
+      "css": ".ds-world-dark { --ink: #f6f4ef; background: #0b0b0c; padding: 32px 32px 90px; } .ds-phone { position: relative; width: 180px; aspect-ratio: 600 / 1304; padding: 1.7%; border-radius: 14.5% / 6.7%; background: #050506; box-shadow: 0 0 0 1.5px #4a4c52, 0 0 0 2.5px #1b1c1f, inset 0 0 0 1px rgba(255,255,255,0.06), 0 30px 60px -20px rgba(0,0,0,0.5), 0 10px 20px -10px rgba(0,0,0,0.3); margin: 0 auto; } .ds-phone::before { content: ''; position: absolute; top: 3.1%; left: 50%; width: 29%; height: 3.9%; translate: -50% 0; border-radius: 999px; background: #000; z-index: 2; } .ds-screen { width: 100%; height: 100%; border-radius: 12.8% / 5.9%; background: #1c1f26; } .ds-loop { position: absolute; left: 50%; bottom: -58px; translate: -50% 0; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--ink) 10%, transparent); color: var(--ink); opacity: 0.8; cursor: pointer; transition: opacity 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-loop:hover, .ds-loop:focus-visible { opacity: 1; } .ds-loop:focus-visible { outline: 2px solid #ff6a13; outline-offset: 3px; } .ds-loop:active { transform: scale(0.94); } .ds-loop svg { width: 18px; height: 18px; }"
     },
     {
       "name": "Terminal Window",
@@ -505,7 +574,7 @@
   ],
   "narrative": {
     "northStar": "The Product Shelf",
-    "overview": "**Creative North Star: \"The Product Shelf\"**\n\nThe site is a frame, not a brand. A cool concrete ground with graphite ink holds the page and owns no hue of its own; colour arrives only with the work. Each shipped product gets a full-bleed band painted in that app's own palette (Liftrix graphite and orange, Linaw forest and leaf, tortui slate and cyan), and the fixed masthead takes on the world of whichever band is passing beneath it. Leaving a product band returns you to concrete.\n\nDensity is editorial and sparse: one large condensed grotesque headline per region, generous band padding, and information organised by hairline rules rather than boxes. The only objects with physical presence are the products themselves, shown as running loops inside realistic CSS phones and a terminal window, and the hero shows two of them side by side, never overlapping. Everything else is flat type on a ground.\n\nThree faces divide the work cleanly. Bricolage Grotesque, condensed and tightly tracked, carries every headline; Schibsted Grotesk carries reading text and controls; Martian Mono is reserved for data (platforms, versions, stacks) and for tortui's own name, which ends in a blinking cyan caret.",
+    "overview": "**Creative North Star: \"The Product Shelf\"**\n\nThe site is a frame, not a brand. A cool concrete ground with graphite ink holds the page and owns no hue of its own; colour arrives only with the work. Each shipped product gets a full-bleed band painted in that app's own palette (Gallopwood sky and plum, Liftrix graphite and orange, Linaw forest and leaf, tortui slate and cyan), and the fixed masthead takes on the world of whichever band is passing beneath it. Leaving a product band returns you to concrete.\n\nDensity is editorial and sparse: one large condensed grotesque headline per region, generous band padding, and information organised by hairline rules rather than boxes. The only objects with physical presence are the products themselves, shown as running loops inside realistic CSS phones and a terminal window, and the hero shows two of them side by side, never overlapping. Everything else is flat type on a ground.\n\nThree faces divide the work cleanly. Bricolage Grotesque, condensed and tightly tracked, carries every headline; Schibsted Grotesk carries reading text and controls; Martian Mono is reserved for data (platforms, versions, stacks) and for tortui's own name, which ends in a blinking cyan caret.",
     "keyCharacteristics": [
       "A colourless concrete frame; every hue on the page belongs to a product.",
       "Full-bleed project bands, each a complete world of six tokens (ground, ink, muted, line, accent, on-accent).",
