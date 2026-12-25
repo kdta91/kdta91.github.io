@@ -7,11 +7,16 @@ colors:
   frame-muted: "#4f5257"
   frame-paper: "#f3f3ef"
   frame-line: "rgba(18, 19, 22, 0.16)"
-  liftrix-graphite: "#0f1115"
-  liftrix-ink: "#f5f5f7"
-  liftrix-muted: "#9aa1ac"
-  liftrix-orange: "#f97316"
-  liftrix-line: "rgba(245, 245, 247, 0.14)"
+  liftrix-graphite: "#0b0b0c"
+  liftrix-ink: "#f6f4ef"
+  liftrix-muted: "#a3a19b"
+  liftrix-orange: "#ff6a13"
+  liftrix-line: "rgba(246, 244, 239, 0.14)"
+  gallopwood-sky: "#8cd9ff"
+  gallopwood-plum: "#2f184b"
+  gallopwood-muted: "#4b3a66"
+  gallopwood-violet: "#3b1f5c"
+  gallopwood-line: "rgba(47, 24, 75, 0.2)"
   linaw-forest: "#04341f"
   linaw-paper: "#f4f2ea"
   linaw-sage: "#a6dcbc"
@@ -131,6 +136,13 @@ components:
     rounded: "{rounded.pill}"
     padding: "0.7rem 1.25rem"
     height: "2.875rem"
+  button-primary-gallopwood:
+    backgroundColor: "{colors.gallopwood-violet}"
+    textColor: "#ffffff"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    padding: "0.7rem 1.25rem"
+    height: "2.875rem"
   button-primary-linaw:
     backgroundColor: "{colors.linaw-leaf}"
     textColor: "{colors.linaw-forest}"
@@ -194,7 +206,7 @@ components:
 
 **Creative North Star: "The Product Shelf"**
 
-The site is a frame, not a brand. A cool concrete ground with graphite ink holds the page and owns no hue of its own; colour arrives only with the work. Each shipped product gets a full-bleed band painted in that app's own palette (Liftrix graphite and orange, Linaw forest and leaf, DropCove black and white, tortui slate and cyan), and the fixed masthead takes on the world of whichever band is passing beneath it. Leaving a product band returns you to concrete.
+The site is a frame, not a brand. A cool concrete ground with graphite ink holds the page and owns no hue of its own; colour arrives only with the work. Each shipped product gets a full-bleed band painted in that app's own palette (Gallopwood sky and plum, Liftrix graphite and orange, Linaw forest and leaf, DropCove black and white, tortui slate and cyan), and the fixed masthead takes on the world of whichever band is passing beneath it. Leaving a product band returns you to concrete.
 
 Density is editorial and sparse: one large condensed grotesque headline per region, generous band padding, and information organised by hairline rules rather than boxes. The only objects with physical presence are the products themselves, shown as running loops inside realistic CSS phones, a Mac screen and a terminal window, and the hero features only the latest of them, in a card painted in its own world. Everything else is flat type on a ground.
 
@@ -210,7 +222,7 @@ Three faces divide the work cleanly. Bricolage Grotesque, condensed and tightly 
 
 ## Colors
 
-Five worlds share one six-token contract; the frame is achromatic and each product world brings exactly one accent (DropCove's is white, its own product's monochrome).
+Six worlds share one six-token contract; the frame is achromatic and each product world brings exactly one accent (DropCove's is white, its own product's monochrome).
 
 ### Primary
 - **Graphite Ink** (frame-graphite): the frame's ink and also its "accent". Primary buttons, focus rings and text selection on concrete are graphite, so the frame never introduces a hue of its own.
@@ -218,16 +230,17 @@ Five worlds share one six-token contract; the frame is achromatic and each produ
 
 ### Secondary
 - **Liftrix Orange** (liftrix-orange): the single accent of the Liftrix band; primary button fill, focus ring and selection, with graphite text on it.
+- **Gallopwood Violet** (gallopwood-violet): the Gallopwood band's accent, carrying white text. The game's pink stays inside its own art: it is too light on the sky for a focus ring.
 - **Linaw Leaf** (linaw-leaf): the Linaw band's accent, carrying forest text.
-- **DropCove White** (dropcove-white): the DropCove band's accent, carrying black text; the hero card uses it while DropCove is the latest release.
+- **DropCove White** (dropcove-white): the DropCove band's accent, carrying black text.
 - **Terminal Cyan** (tortui-cyan): the tortui band's accent, the caret after its name and the `code` highlight in terminal captions.
 
 ### Neutral
-- **Liftrix Graphite** (liftrix-graphite), **Linaw Forest** (linaw-forest), **DropCove Black** (dropcove-black), **Terminal Slate** (tortui-slate): the band grounds. Each paints the full width of its band and, through the masthead, the `theme-color` meta.
-- **Liftrix Ink** (liftrix-ink), **Linaw Paper** (linaw-paper), **Terminal Ink** (tortui-ink): primary text in each product world (graphite plays this role on the frame).
+- **Gallopwood Sky** (gallopwood-sky), **Liftrix Graphite** (liftrix-graphite), **Linaw Forest** (linaw-forest), **DropCove Black** (dropcove-black), **Terminal Slate** (tortui-slate): the band grounds. Each paints the full width of its band and, through the masthead, the `theme-color` meta.
+- **Gallopwood Plum** (gallopwood-plum), **Liftrix Ink** (liftrix-ink), **Linaw Paper** (linaw-paper), **Terminal Ink** (tortui-ink): primary text in each product world (graphite plays this role on the frame).
 - **Frame Paper** (frame-paper): text on the graphite frame button and selection; never a ground.
-- **Frame Muted** (frame-muted), **Liftrix Muted** (liftrix-muted), **Linaw Sage** (linaw-sage), **Terminal Muted** (tortui-muted): ledes, meta lines, note bodies, stacks and inactive nav links.
-- **Hairlines** (frame-line, liftrix-line, linaw-line, tortui-line): the ink at 14 to 16% alpha, for every rule, row divider, ghost-button border and band seam.
+- **Frame Muted** (frame-muted), **Gallopwood Muted** (gallopwood-muted), **Liftrix Muted** (liftrix-muted), **Linaw Sage** (linaw-sage), **Terminal Muted** (tortui-muted): ledes, meta lines, note bodies, stacks and inactive nav links.
+- **Hairlines** (frame-line, gallopwood-line, liftrix-line, linaw-line, tortui-line): the ink at 14 to 20% alpha, for every rule, row divider, ghost-button border and band seam.
 - **Device Black** (device-black) and **Titanium Edge** (device-titanium): the phone's bezel and its 1.5px edge ring. They are device materials, identical in every world, so a phone reads as the same physical object on concrete, graphite, forest or slate.
 
 ### Named Rules
@@ -293,7 +306,7 @@ Two shape families. Interface controls are fully round: pill buttons (999px), ci
 ## Components
 
 ### Buttons
-Confident pills that take the band's accent, so the same button is graphite on concrete, orange on Liftrix, leaf on Linaw, white on DropCove and cyan on tortui.
+Confident pills that take the band's accent, so the same button is graphite on concrete, violet on Gallopwood, orange on Liftrix, leaf on Linaw, white on DropCove and cyan on tortui.
 - **Shape:** fully round (pill), minimum height 2.875rem.
 - **Primary:** accent fill with on-accent text, 600 weight, a 1.125em inline SVG icon before or after the label (GitHub mark, or an up-right arrow for outbound product links), gap 0.6rem.
 - **Hover / Focus:** lifts 1px (200ms ease-out) and settles on press; focus is a 2px accent outline at 3px offset. Colour changes ride the 650ms world transition.
@@ -309,6 +322,7 @@ A full-bleed section with `data-theme` set to its product. The summary holds the
 ### Device Frames
 - **Phone:** a realistic CSS device at aspect 600 / 1304: a thin 1.7% black bezel, a titanium edge ring, and a black Dynamic Island pill (29% by 3.9%, 3.1% from the top) laid over the capture's empty status-bar centre. Video covers the screen with black behind. The phone is identical in every world.
 - **Screen:** a Mac display for DropCove: a 0.625rem near-black bezel with an 18px radius and a hairline edge ring, the capture inside at 8px radius. The recording already carries its own menu bar and notch, so the frame draws neither. Video is cropped to 21 / 10 from the 2400 × 840 recording: the left edge lands in the menu-bar gap after "Edit", the clock drops out, and the whole notch panel stays in frame. The loop is re-cut to open on the drop zone (2 s into the source recording) so first play matches the poster. In the hero card the bezel slims to 0.375rem; in the band the screen keeps a 58px bottom margin for its loop control.
+- **Tablet (`.screen.tablet`):** the Screen frame around a full 16:9 capture, for Gallopwood.
 - **Terminal:** tortui-slate window with a 30px darker title bar (three dots and the command in mono), video at 1100 / 440, and a hairline-topped mono caption with the command highlighted in cyan.
 
 ### Loop Control
@@ -318,9 +332,10 @@ Every looping video gets a 44px circular play/pause button injected by script, w
 A disclosure list: each row names a kind of work, and opening it says what a client gets from it. Each row is a native `details` whose summary sets the capability in the index-area face, its stack in mono, and a 1.5rem plus icon that rotates 45° to an x when open (350ms). Hover underlines the area name with a 1px line; the opened paragraph fades down 4px over 400ms.
 
 ### Interactive Layer (playgrounds, palette, Now)
-Every project is playable in place, client-side only. `script.js` lazy-loads each demo module from `js/` (`dropcove`, `linaw`, `tortui`, `liftrix`) when its `[data-demo]` element comes within 400px of the viewport, and the palette module on idle. Demos are hidden without script (`html:not(.js)`), so the bands fall back to their loops and notes. Added JS stays under 60 KB unminified.
+Every project is playable in place, client-side only. `script.js` lazy-loads each demo module from `js/` (`gallopwood`, `dropcove`, `linaw`, `tortui`, `liftrix`) when its `[data-demo]` element comes within 400px of the viewport, and the palette module on idle. Demos are hidden without script (`html:not(.js)`), so the bands fall back to their loops and notes. Added JS stays under 60 KB unminified.
 - **Playground frame (`.play`):** opens with a full-ink rule (like the Capabilities list), a Bricolage title (1.5 to 2rem, wdth 90), a muted one-line sub, then the demo. It reads only the band's world tokens, so the controls (pills, hairline chips, segmented radios) paint themselves in each world.
 - **DropCove notch (`.dc-stage`, signature):** a black notch (12.5rem, 18px bottom radius, hairline ring, camera dot) hangs from the top edge of the DropCove band, whose top padding is removed (`.project-notched`). Pressing it, or dragging a file anywhere over the band, grows it (520ms, `interpolate-size`) into the app's drop zone: file header with an `esc` key chip, three ranked action tiles (Convert to WebP, Resize to 1280 px, Compress to JPEG; ranked by use, the top one pre-run with its "≈ size" estimate, keys 1 to 3 and Enter), then the result card ("155 KB → 26 KB" in mono, the delta in display type, Download, Back to actions, "Nothing left your browser."). Encoding uses OffscreenCanvas where available, else canvas; a browser without WebP encoding gets JPEG and is told so. "Try a sample" re-encodes the real DropCove poster capture as a PNG. The notch, its tiles (#141414 on #2a2a2a) and buttons carry literal DropCove colours: it is the product's own chrome.
+- **Gallopwood sky rings (`.gw`):** a 16:9 canvas flight through ten rings: hold (pointer, Space or Up) to climb, let go to glide, Escape to land, nothing to fail. The horse is cut from a real capture; the scenery uses literal game colours. A live region narrates each ring and where the next one is; under reduced motion the scenery and sparks hold still. Touch scrolling is blocked only during a flight.
 - **Linaw logging card (`.ln-card`):** a paper card (24px, the app's paper and forest) on the forest band with a running total in display type, rows of category glyph, merchant, category and tabular amount, and a pill input with a leaf mic button (shown only where the browser has speech recognition) and a forest Log button. Example chips sit under it on the band. Copy calls it a demo of the logging flow; never "AI" or "smart".
 - **tortui terminal (`.tt-window`):** the terminal device (tortui slate, always) with a 44px key row (/ ↑ ↓ open add back) for touch. Inside, Martian Mono at 0.75rem: the demo banner, tab line, a real search input, results as a grid table (C, Title, Size, S/L, Age, Source; Age and Source drop below a 40rem container), details, and ASCII progress bars. The focused terminal (`role="application"`) takes / j k arrows Enter a q Esc 1 to 4; a polite live region narrates.
 - **Liftrix clock (`.lx`):** segmented radios (AMRAP, EMOM, For time; the checked one in the accent), a clock face between hairlines with Bricolage 800 tabular digits at clamp(5rem, 19vw, 9.5rem) in Liftrix orange (ink during the 3-second lead-in), a mono round line, then a length stepper, Start (accent pill), +1 round, Reset and a Sound toggle. Beeps are WebAudio, created on the first Start.

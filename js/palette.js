@@ -17,15 +17,18 @@ export default function init({ motion, loadDemo }) {
   const open = (url) => () => window.open(url, "_blank", "noopener")
 
   const commands = [
+    { group: "Play", label: "Fly through the rings", hint: "Gallopwood", run: jump("gallopwood", "#gw-start"), keys: "horse game kids wings fly" },
     { group: "Play", label: "Convert an image to WebP", hint: "DropCove", run: jump("dropcove", "#dc-notch"), keys: "drop notch webp image compress resize" },
     { group: "Play", label: "Log “5.75 for coffee”", hint: "Linaw", run: jump("linaw", "#ln-input"), keys: "voice money expense speak" },
     { group: "Play", label: "Run tortui --demo", hint: "tortui", run: jump("tortui", "#tt-term"), keys: "terminal torrent search cli" },
     { group: "Play", label: "Start a workout timer", hint: "Liftrix", run: jump("liftrix", "#lx-start"), keys: "amrap emom for time clock" },
+    { group: "Go to", label: "Gallopwood", hint: "#gallopwood", run: jump("gallopwood"), icon: DOWN },
     { group: "Go to", label: "DropCove", hint: "#dropcove", run: jump("dropcove"), icon: DOWN },
     { group: "Go to", label: "Liftrix", hint: "#liftrix", run: jump("liftrix"), icon: DOWN },
     { group: "Go to", label: "Linaw", hint: "#linaw", run: jump("linaw"), icon: DOWN },
     { group: "Go to", label: "tortui", hint: "#tortui", run: jump("tortui"), icon: DOWN },
     { group: "Go to", label: "Capabilities", hint: "#capabilities", run: jump("capabilities"), icon: DOWN },
+    { group: "Open", label: "Gallopwood on the App Store", run: open("https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905"), icon: ARROW, keys: "horse game kids ios" },
     { group: "Open", label: "dropcoveapp.com", run: open("https://dropcoveapp.com"), icon: ARROW, keys: "dropcove site" },
     { group: "Open", label: "liftrix.app", run: open("https://liftrix.app"), icon: ARROW, keys: "liftrix site" },
     { group: "Open", label: "linaw.app", run: open("https://linaw.app"), icon: ARROW, keys: "linaw site" },
