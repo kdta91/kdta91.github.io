@@ -6,7 +6,7 @@
     <title>Kristoff Ampong · Full-stack and mobile engineer</title>
     <meta
       name="description"
-      content="Full-stack and mobile engineer with 14 years in production. I design, build and ship products end to end: Gallopwood, DropCove, Liftrix, Linaw and Tortui."
+      content="Full-stack and mobile engineer with 14 years in production. I design, build and ship products end to end: Maiden, Gallopwood, DropCove, Liftrix, Linaw and Tortui."
     />
     <meta property="og:title" content="Kristoff Ampong" />
     <meta property="og:description" content="I design, build and ship products end to end." />
@@ -72,19 +72,19 @@
 
         <!-- Latest: one product at a time. To feature a new one, swap the
              data-theme, the media figure and the link; nothing else changes. -->
-        <div class="hero-latest" data-theme="gallopwood">
+        <div class="hero-latest" data-theme="maiden">
           <p class="latest-tag">Latest release</p>
           <figure class="screen tablet latest-media">
-            <video class="loop" muted loop playsinline preload="none" poster="media/gallopwood-poster.webp" aria-label="Latest release, Gallopwood: a winged horse flying at sky rings, riding to the village, the stable, a home by a pond, the farm and a campfire">
-              <source src="media/gallopwood.webm" type="video/webm" />
-              <source src="media/gallopwood.mp4" type="video/mp4" />
+            <video class="loop" muted loop playsinline preload="none" poster="media/maiden-poster.webp" aria-label="Latest release, Maiden: a first-person flight through a derelict cement works, then picking a frame, soldering motor wires and the hangar">
+              <source src="media/maiden.webm" type="video/webm" />
+              <source src="media/maiden.mp4" type="video/mp4" />
             </video>
           </figure>
-          <a class="latest-link" href="#gallopwood" aria-label="Latest release: Gallopwood. An offline 3D horse world for kids, on iPhone and iPad. Jump to the project.">
-            <img src="images/projects/gallopwood-icon.png" alt="" width="44" height="44" />
+          <a class="latest-link" href="#maiden" aria-label="Latest release: Maiden. Build an FPV drone from real parts and fly it in your browser. Jump to the project.">
+            <img src="images/projects/maiden-icon.svg" alt="" width="44" height="44" />
             <span class="latest-text">
-              <strong>Gallopwood</strong>
-              <span>An offline 3D horse world for kids, on iPhone and iPad.</span>
+              <strong>Maiden</strong>
+              <span>Build an FPV drone from real parts and fly it in your browser.</span>
             </span>
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -93,6 +93,55 @@
 
       <!-- Work -->
       <div id="work" class="work">
+        <!-- Maiden -->
+        <section class="project" id="maiden" data-theme="maiden" aria-labelledby="maiden-name">
+          <div class="project-summary">
+            <img src="images/projects/maiden-icon.svg" alt="" class="app-icon" width="72" height="72" />
+            <h2 class="project-name" id="maiden-name">Maiden</h2>
+            <p class="meta">Browser · no install · best on a computer</p>
+            <p class="project-line">
+              An FPV drone simulator. Build a quad from real parts, flash it,
+              then fly it with your own radio.
+            </p>
+            <div class="project-links">
+              <a class="button" href="https://maidenfpv.pages.dev" target="_blank" rel="noopener">Fly it in your browser <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+
+          <div class="project-detail">
+            <figure class="screen tablet project-screen">
+              <video class="loop" muted loop playsinline preload="none" poster="media/maiden-poster.webp" aria-label="Maiden: a first-person flight through a derelict cement works, then picking a frame, soldering motor wires and the hangar">
+                <source src="media/maiden.webm" type="video/webm" />
+                <source src="media/maiden.mp4" type="video/mp4" />
+              </video>
+            </figure>
+
+            <dl class="notes">
+              <div>
+                <dt>New to FPV? Start here</dt>
+                <dd>28 hands-on steps take you from picking parts to soldering, flashing, setup and a first hover. Make your mistakes here, before you spend money on a real quad.</dd>
+              </div>
+              <div>
+                <dt>Already flying? Bring your radio</dt>
+                <dd>Plug in an EdgeTX or OpenTX radio over USB, set your own rates and try a build before you buy it. There are 369 parts from 49 brands, for 3 to 12 inch quads.</dd>
+              </div>
+              <div>
+                <dt>The parts are the physics</dt>
+                <dd>No hidden stat bars. Props, motors, battery sag, wind and the flight controller are simulated 4,000 times a second, so a parts change is something you feel on the sticks.</dd>
+              </div>
+              <div>
+                <dt>Video that breaks up like the real thing</dt>
+                <dd>Analog, HDZero, DJI and Walksnail each have their own delay and their own way of falling apart behind concrete.</dd>
+              </div>
+              <div>
+                <dt>Built with Claude</dt>
+                <dd>I directed it and test-flew it. Claude Opus 5.6 wrote the code, in Claude Code.</dd>
+              </div>
+            </dl>
+            <p class="stack">TypeScript · three.js · WebGL 2 · GLSL · Preact · Vite · Vitest · Cloudflare · Claude Code · Claude Opus 5.6</p>
+          </div>
+        </section>
+
         <!-- Gallopwood -->
         <section class="project" id="gallopwood" data-theme="gallopwood" aria-labelledby="gallopwood-name">
           <div class="project-summary">
@@ -441,7 +490,7 @@
           <details>
             <summary>
               <span class="index-area">Mobile apps, Mac apps and games</span>
-              <span class="index-stack">React Native · Expo · SwiftUI · AppKit · Kotlin · Godot</span>
+              <span class="index-stack">React Native · Expo · SwiftUI · AppKit · Kotlin · Godot · three.js</span>
               <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
             </summary>
             <p>

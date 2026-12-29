@@ -222,7 +222,7 @@ Three faces divide the work cleanly. Bricolage Grotesque, condensed and tightly 
 
 ## Colors
 
-Six worlds share one six-token contract; the frame is achromatic and each product world brings exactly one accent (DropCove's is white, its own product's monochrome).
+Seven worlds share one six-token contract; the frame is achromatic and each product world brings exactly one accent (DropCove's is white, its own product's monochrome).
 
 ### Primary
 - **Graphite Ink** (frame-graphite): the frame's ink and also its "accent". Primary buttons, focus rings and text selection on concrete are graphite, so the frame never introduces a hue of its own.
@@ -230,6 +230,7 @@ Six worlds share one six-token contract; the frame is achromatic and each produc
 
 ### Secondary
 - **Liftrix Orange** (liftrix-orange): the single accent of the Liftrix band; primary button fill, focus ring and selection, with graphite text on it.
+- **Maiden Yellow** (`#f3bd12`): the Maiden band's ground, the yellow of the app's icon and main buttons; its ink `#161512` is also the accent, carrying yellow text.
 - **Gallopwood Violet** (gallopwood-violet): the Gallopwood band's accent, carrying white text. The game's pink stays inside its own art: it is too light on the sky for a focus ring.
 - **Linaw Leaf** (linaw-leaf): the Linaw band's accent, carrying forest text.
 - **DropCove White** (dropcove-white): the DropCove band's accent, carrying black text.

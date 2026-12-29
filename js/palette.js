@@ -17,11 +17,13 @@ export default function init({ motion, loadDemo }) {
   const open = (url) => () => window.open(url, "_blank", "noopener")
 
   const commands = [
+    { group: "Play", label: "Fly an FPV quad", hint: "Maiden", run: open("https://maidenfpv.pages.dev"), keys: "drone simulator fpv maiden radio" },
     { group: "Play", label: "Fly through the rings", hint: "Gallopwood", run: jump("gallopwood", "#gw-start"), keys: "horse game kids wings fly" },
     { group: "Play", label: "Convert an image to WebP", hint: "DropCove", run: jump("dropcove", "#dc-notch"), keys: "drop notch webp image compress resize" },
     { group: "Play", label: "Log “5.75 for coffee”", hint: "Linaw", run: jump("linaw", "#ln-input"), keys: "voice money expense speak" },
     { group: "Play", label: "Run tortui --demo", hint: "tortui", run: jump("tortui", "#tt-term"), keys: "terminal torrent search cli" },
     { group: "Play", label: "Start a workout timer", hint: "Liftrix", run: jump("liftrix", "#lx-start"), keys: "amrap emom for time clock" },
+    { group: "Go to", label: "Maiden", hint: "#maiden", run: jump("maiden"), icon: DOWN },
     { group: "Go to", label: "Gallopwood", hint: "#gallopwood", run: jump("gallopwood"), icon: DOWN },
     { group: "Go to", label: "DropCove", hint: "#dropcove", run: jump("dropcove"), icon: DOWN },
     { group: "Go to", label: "Liftrix", hint: "#liftrix", run: jump("liftrix"), icon: DOWN },

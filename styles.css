@@ -11,6 +11,15 @@
   --on-accent: #f3f3ef;
 }
 
+[data-theme="maiden"] {
+  --bg: #f3bd12;
+  --ink: #161512;
+  --muted: #453a12;
+  --line: rgba(22, 21, 18, 0.2);
+  --accent: #161512;
+  --on-accent: #f3bd12;
+}
+
 [data-theme="gallopwood"] {
   --bg: #8cd9ff;
   --ink: #2f184b;
