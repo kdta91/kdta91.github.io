@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kristoff · Links</title>
-    <meta name="description" content="Kristoff builds things out loud: apps, tools, side quests. Gallopwood, DropCove, Liftrix, Linaw, tortui, and the YouTube channel @kristoffbuilds." />
+    <meta name="description" content="Kristoff builds things out loud: apps, tools, side quests. Maiden, Gallopwood, DropCove, Liftrix, Linaw, tortui, and the YouTube channel @kristoffbuilds." />
     <meta property="og:title" content="Kristoff · Links" />
     <meta property="og:description" content="I build things out loud: apps, tools, side quests." />
     <meta property="og:type" content="website" />
@@ -36,6 +36,14 @@
         --line: rgba(255, 255, 255, 0.16);
         --accent: #fff;
         --on-accent: #000;
+      }
+      [data-theme="maiden"] {
+        --bg: #f3bd12;
+        --ink: #161512;
+        --muted: #453a12;
+        --line: rgba(22, 21, 18, 0.2);
+        --accent: #161512;
+        --on-accent: #f3bd12;
       }
       [data-theme="gallopwood"] {
         --bg: #8cd9ff;
@@ -357,19 +365,24 @@
 
       <section aria-labelledby="now-shipping">
         <h2 id="now-shipping">Now shipping</h2>
-        <a class="card feature" data-theme="gallopwood" href="https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905">
-          <img src="../images/projects/gallopwood-icon.png" alt="" width="60" height="60" />
+        <a class="card feature" data-theme="maiden" href="https://maidenfpv.pages.dev">
+          <img src="../images/projects/maiden-icon.svg" alt="" width="60" height="60" />
           <span class="card-text">
-            <span class="tag">New · iPhone and iPad</span>
-            <strong>Gallopwood</strong>
+            <span class="tag">New · in your browser</span>
+            <strong>Maiden</strong>
           </span>
-          <p>An offline 3D horse world for kids. Style a horse, earn its wings and go exploring. No ads, no in-app purchases.</p>
-          <span class="pill">Get it on the App Store <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <p>An FPV drone simulator. Learn to build a quad from real parts, then fly it with your own radio. Best on a computer.</p>
+          <span class="pill">Fly it <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
       </section>
 
       <section aria-labelledby="also-built">
         <h2 id="also-built">Also built</h2>
+        <a class="card" data-theme="gallopwood" href="https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905">
+          <img src="../images/projects/gallopwood-icon.png" alt="" width="48" height="48" loading="lazy" />
+          <span class="card-text"><strong>Gallopwood</strong><span>An offline 3D horse world for kids, on iPhone and iPad. No ads, no in-app purchases.</span></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
         <a class="card" data-theme="dropcove" href="https://dropcoveapp.com/?ref=kristoffbuilds">
           <img src="../images/projects/dropcove-icon.png" alt="" width="48" height="48" loading="lazy" />
           <span class="card-text"><strong>DropCove</strong><span>Drop a file on your Mac's notch to convert, compress or OCR it. Free for macOS.</span></span>

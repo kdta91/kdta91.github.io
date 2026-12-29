@@ -1,6 +1,7 @@
 // ── Now: one object, edit it to update the strip near the top ───────────
 const NOW = [
-  { tag: "New", text: "Gallopwood on the App Store", detail: "2026-12-06", href: "#gallopwood" },
+  { tag: "New", text: "Maiden, an FPV simulator", href: "#maiden" },
+  { tag: "Shipped", text: "Gallopwood on the App Store", detail: "2026-12-06", href: "#gallopwood" },
   { tag: "Shipped", text: "Liftrix 1.8", detail: "2026-12-24", href: "#liftrix" },
   { tag: "Watch", text: "The new DropCove demo", href: "https://youtu.be/LQPvZWMQlDQ" },
   { tag: "Follow", text: "@kristoffbuilds on YouTube", href: "https://www.youtube.com/@kristoffbuilds" },
